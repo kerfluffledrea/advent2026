@@ -41,5 +41,5 @@ fn start_robot(program : &String) -> u32 {
         }
         previous_value = values[&waypoint];
     }
-    return(distance_travelled);
+    return distance_travelled;
 }
